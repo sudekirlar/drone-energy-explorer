@@ -52,12 +52,12 @@ PALETTES = {
     # designed to stay distinguishable for the common types of colour-vision deficiency.
     "categorical": [
         "#0072B2",
-        "#E69F00",
-        "#CC79A7",
-        "#009E73",
-        "#56B4E9",
         "#D55E00",
         "#F0E442",
+        "#009E73",
+        "#56B4E9",
+        "#CC79A7",
+        "#E69F00",
     ],
     # Diverging, for "observed minus predicted": blue below, grey at zero, red above.
     "diverging": [
