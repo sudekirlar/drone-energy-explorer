@@ -99,7 +99,6 @@ docs/               decisions, interfaces, model card
 The route map sends selected flights to the 3D cube or to the timeline.
 Phase and waypoint labels are algorithmic estimates rather than hand-annotated ground truth.
 
-<<<<<<< HEAD
 ### Energy & Experimental Conditions — Sude Kırlar
 
 | Chart | Question | Interaction |
@@ -228,7 +227,6 @@ Each requirement of the assignment, where it is met, and how to check it.
 - Connected flight selections between the map, 3D view and timeline.
 - Implemented the Overview data-quality content and contributed validation checks.
 
-<<<<<<< HEAD
 ### Sude Kırlar — Platform & Energy
 
 - Set up the repository: its structure, pinned dependencies, linting and pre-commit checks, CI, code owners, issue and pull request templates, and the contributing guide.
@@ -249,8 +247,8 @@ Each requirement of the assignment, where it is met, and how to check it.
 - Built G7 (9-axis interactive parallel coordinates with axis reordering and brushing, `pcp.py`) and linked its cluster selection across the multivariate views.
 - Built G8 (lower-triangle scatterplot matrix with multi-attribute colour encodings and box selection, `splom.py`).
 - Built G9 (phase × payload kernel-density violin distributions with optional observation overlays and cut-axis annotations, `violin.py`).
-- Built G10 (dense 2 s flight × time phase heatmap replacing the sparse calendar grid, with multi-metric sorting and cluster separators, `heatmap.py`, `D1`).
-- Authored unit tests for all four multivariate charts (`test_pcp.py`, `test_splom.py`, `test_violin.py`, `test_heatmap.py`) and led the RUSTIC quality-assurance fixes across axis labels and colour-blindness contrast.
+- Built G10 (dense 2 s flight × time phase heatmap replacing the sparse calendar grid, with multi-metric sorting and cluster separators, `flight_heatmap.py`, `D1`).
+- Authored unit tests for all four multivariate charts (`test_pcp.py`, `test_splom.py`, `test_violin.py`, `test_flight_heatmap.py`) and led the RUSTIC quality-assurance fixes across axis labels and colour-blindness contrast.
 
 Process rules: [CONTRIBUTING.md](CONTRIBUTING.md).
 
